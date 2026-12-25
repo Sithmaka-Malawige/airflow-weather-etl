@@ -1,0 +1,13 @@
+# Secrets - never push
+.env
+
+# Airflow runtime files
+logs/
+config/airflow.cfg
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
